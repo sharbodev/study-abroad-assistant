@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import './PageLayout.css'
 
 export default function CSSProfile() {
