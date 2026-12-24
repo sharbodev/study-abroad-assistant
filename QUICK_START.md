@@ -14,7 +14,7 @@
 Open the file `.env.local` in your project root and paste your key:
 
 ```
-VITE_GEMINI_API_KEY=paste_your_key_here
+GEMINI_API_KEY=paste_your_key_here
 ```
 
 ### Step 3: Run the App (2 minutes)
@@ -49,7 +49,7 @@ git push
 
 # Then on Vercel:
 # 1. Import your repo
-# 2. Add environment variable: VITE_GEMINI_API_KEY = (your key)
+# 2. Add environment variable: GEMINI_API_KEY = (your key)
 # 3. Deploy!
 ```
 
