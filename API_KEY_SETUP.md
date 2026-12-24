@@ -31,7 +31,7 @@ AIzaSyB1234567890abcdefghijklmnopqrstuvwxyz
 3. Add this line:
 
 ```
-VITE_GEMINI_API_KEY=AIzaSyB1234567890abcdefghijklmnopqrstuvwxyz
+GEMINI_API_KEY=AIzaSyB1234567890abcdefghijklmnopqrstuvwxyz
 ```
 
 Make sure to replace the example key with YOUR actual key!
@@ -51,6 +51,7 @@ Your AI features should now work. Try the Essay Helper or Mental Health chat to 
 ## 🚨 Important Notes
 
 - **Keep your API key secret!** Never share it or commit it to GitHub
+- **Never add the `VITE_` prefix** to the key name: Vite puts such values into the public website
 - The free tier includes generous limits (60 requests per minute)
 - If you hit rate limits, just wait a minute and try again
 - For production deployment on Vercel, add the API key in the Vercel dashboard under Settings → Environment Variables
@@ -59,7 +60,7 @@ Your AI features should now work. Try the Essay Helper or Mental Health chat to 
 
 **Error: "API key not configured"**
 - Make sure `.env.local` file exists in the root folder
-- Check that the file contains: `VITE_GEMINI_API_KEY=your_key`
+- Check that the file contains: `GEMINI_API_KEY=your_key`
 - Restart the dev server
 
 **Error: "Rate limit reached"**

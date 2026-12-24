@@ -24,6 +24,8 @@
 
 ## Option 2: Netlify
 
+> The AI features use a Vercel Function (`api/ai.ts`), so they work only on Vercel.
+
 1. Push to GitHub (same as above)
 
 2. Go to [netlify.com](https://netlify.com) → "Add new site" → "Import an existing project"

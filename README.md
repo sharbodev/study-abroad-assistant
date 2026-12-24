@@ -40,7 +40,7 @@ npm install
 Create a `.env.local` file in the root directory:
 
 ```bash
-VITE_GEMINI_API_KEY=your_api_key_here
+GEMINI_API_KEY=your_api_key_here
 ```
 
 Replace `your_api_key_here` with your actual API key from step 2.
@@ -65,7 +65,7 @@ npm run build
 2. Go to [Vercel](https://vercel.com)
 3. Import your repository
 4. Add environment variable:
-   - Key: `VITE_GEMINI_API_KEY`
+   - Key: `GEMINI_API_KEY`
    - Value: Your Gemini API key
 5. Deploy!
 
